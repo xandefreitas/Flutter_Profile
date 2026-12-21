@@ -195,6 +195,7 @@ class _CertificatesScreenState extends State<CertificatesScreen> {
 
                                   ...filteredCertificates.reversed.map(
                                     (e) => CertificateExpandableCard(
+                                      key: ValueKey(e.id),
                                       certificate: e,
                                       isAdmin: widget.isAdmin,
                                       updateCertificate: updateCertificate,
